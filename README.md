@@ -40,4 +40,4 @@ atípicos y segmentar clientes para optimizar la oferta comercial.
 └── README.md
 
 ## 👤 Autor
-[Tu nombre]
+[David Alejandro]
